@@ -1,4 +1,6 @@
-h1. What’s AckMate good for?
+If you're already familiar with @ack@ and you know what goes in a @.ackrc@ file then you can probably just jump straight to the [[Usage]] page. Otherwise, read on...
+
+h2. What’s AckMate (and ack) good for?
 
 99% of the time that I use “Find in Project”, I’m not interested in bulk text replacement: I just want to find some text, and fast.
 
