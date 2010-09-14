@@ -52,4 +52,4 @@ Assuming @~/bin@ is in your search path, create a symbolic link from the command
 
 <pre><code>
 ln -s ~/Library/Application\ Support/TextMate/PlugIns/AckMate.tmplugin/Contents/Resources/ackmate_ack ~/bin/ack
-</pre></code>
+</code></pre>
