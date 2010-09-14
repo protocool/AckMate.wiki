@@ -6,7 +6,7 @@ AckMate's menu item is installed under @Edit->Find->Search Project With AckMate.
 
 If you want to change AckMate's keyboard shortcut to something else, you can easily do so in System Preferences under @Keyboard->Keyboard Shortcuts@.
 
-h3. The AckMate window
+h2. The AckMate window
 
 Most of the time, you’ll just type in your search term and hit “Return”.
 
