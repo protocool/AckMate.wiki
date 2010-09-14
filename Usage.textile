@@ -1,8 +1,12 @@
+If you want to learn about @ack@ or you'd like to understand how to set up your @.ackrc@ file then take a look at the [[Home]] page.
+
+h2. Invoking AckMate
+
 AckMate's menu item is installed under @Edit->Find->Search Project With AckMate...@ and its default keyboard shortcut is @ctrl-option-command-f@.
 
 If you want to change AckMate's keyboard shortcut to something else, you can easily do so in System Preferences under @Keyboard->Keyboard Shortcuts@.
 
-h2. The AckMate window
+h3. The AckMate window
 
 Most of the time, you’ll just type in your search term and hit “Return”.
 
