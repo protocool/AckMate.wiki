@@ -8,7 +8,7 @@ If you want to change AckMate's keyboard shortcut to something else, you can eas
 
 h2. The AckMate window
 
-Most of the time, you’ll just type in your search term and hit “Return”.
+Most of the time, you’ll just type in your search term and hit “Return” or "Command-Return" (which limits your search to the folder you have selected in TextMate's project drawer).
 
 By default, AckMate treats your search term as a regular expression. If you want to switch that off, you check the @Literal match@ checkbox.
 
