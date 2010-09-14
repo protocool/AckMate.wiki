@@ -4,9 +4,13 @@ h2. Invoking AckMate
 
 AckMate's menu item is installed under @Edit->Find->Search Project With AckMate...@ and its default keyboard shortcut is @ctrl-option-command-f@.
 
-If you want to change AckMate's keyboard shortcut to something else, you can easily do so in System Preferences under @Keyboard->Keyboard Shortcuts@.
+If you want to change AckMate's keyboard shortcut to something else, you can easily do so in System Preferences under @Keyboard->Keyboard Shortcuts@ like this:
+
+!http://protocool.github.com/AckMate/images/ackmate_kb_shortcut.png!
 
 h2. The AckMate window
+
+!http://protocool.github.com/AckMate/images/ackmate_window.png!
 
 Most of the time, you’ll just type in your search term and hit “Return” or "Command-Return" (which limits your search to the folder you have selected in TextMate's project drawer).
 
