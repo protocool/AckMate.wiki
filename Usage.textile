@@ -42,6 +42,14 @@ It’s also possible to amend the list of filetypes in the options field but you
 
 You do this either by selecting the @“Edit->Find->Search Project With AckMate”@ menu or by pressing @Ctrl-Opt-Cmd-F@ (or whatever system-preferences keyboard shortcut you’ve chosen).
 
+h3. Searching Only in Selected Folders
+
+At least [[three|https://github.com/protocool/AckMate/issues/closed#issue/1]] [[people|https://github.com/protocool/AckMate/issues/closed#issue/15]] have [[asked|https://github.com/protocool/AckMate/issues/closed#issue/1]] how to restrict the search only to a given subfolder.  Holding (or releasing) the @Command@ key toggles the AckMate window between "search the whole project" and "search in selection" mode.
+
+When the @Command@ key is pressed, you can see the "Search" button change to "In Selection". (If you don't have a folder selected in TextMate, the search button is disabled during "In Selection".)
+
+So basically, in the AckMate window: @Return@ searches the whole project, @Cmd+Return@ searches just your selected folder.
+
 h2. Remembering your preferences
 
 TextMate’s “Find in Project” window is actually shared across all of your open projects. This may be good or bad, depending on your point of view. For me it’s bad.
