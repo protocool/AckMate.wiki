@@ -1,0 +1,11 @@
+If you get a big blob of errors at the end of your search results talking about characters, Unicode, UTF-8, and other lovely things, do this:
+
+1. `mate ~/Library/Application\ Support/TextMate/PlugIns/AckMate.tmplugin/Contents/Resources/ackmate_ack`
+2. add this directly above `my $header = <$fh>;` on line 1560:
+
+        local $SIG{__WARN__} = sub {
+          my $e = shift;
+          App::Ack::warn( "$e\n  $filename\n\nYou probably want to either convert this file to utf-8, ignore it in ~/.ackrc, or delete it.\n\n" );
+          return;
+        };
+3. now you'll know which files are the problem files, and what to do about it.
