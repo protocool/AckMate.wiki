@@ -9,7 +9,8 @@ local $SIG{__WARN__} = sub {
   return;
 };
 ```
-3. now you'll know which files are the problem files, and what to do about it. To ignore certain file types, put something like this in your ~/.ackrc file:
-````--type-set=bin=.pdf
+3. now you'll know which files are the problem files, and what to do about it. To ignore certain file types, put something like this in your **~/.ackrc** file:
+```
+--type-set=bin=.pdf
 --nobin
-````
+```
