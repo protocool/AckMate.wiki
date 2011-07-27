@@ -14,3 +14,5 @@ local $SIG{__WARN__} = sub {
 --type-set=bin=.pdf
 --nobin
 ```
+
+This will only work if `--all` is not in your **~/.ackrc**.
