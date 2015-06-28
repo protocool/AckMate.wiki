@@ -16,3 +16,12 @@ local $SIG{__WARN__} = sub {
 ```
 
 This will only work if `--all` is not in your **~/.ackrc**.
+
+
+If it didn't work for you add this:
+
+    no warnings "utf8";
+
+on line 2628 right after
+
+    sub next_text {
